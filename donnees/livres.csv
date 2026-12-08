@@ -1,0 +1,31 @@
+code,titre,auteur,annee,genre,langue,exemplaires
+L001,Le Petit Prince,Antoine de Saint-Exupery,1943,Jeunesse,FR,2
+L002,Les Miserables,Victor Hugo,1862,Roman,FR,1
+L003,L'Etranger,Albert Camus,1942,Roman,FR,2
+L004,La Boite a merveilles,Ahmed Sefrioui,1954,Roman,FR,1
+L005,Le Pain nu,Mohamed Choukri,1980,Roman,AR,1
+L006,Germinal,Emile Zola,1885,Roman,FR,3
+L007,Le Comte de Monte-Cristo,Alexandre Dumas,1844,Roman,FR,1
+L008,Vingt mille lieues sous les mers,Jules Verne,1870,Jeunesse,FR,2
+L009,Asterix le Gaulois,Goscinny et Uderzo,1961,BD,FR,3
+L010,Persepolis,Marjane Satrapi,2000,BD,FR,1
+L011,L'Arabe du futur,Riad Sattouf,2014,BD,FR,3
+L012,Le Rouge et le Noir,Stendhal,1830,Roman,FR,1
+L013,Madame Bovary,Gustave Flaubert,1857,Roman,FR,1
+L014,Le Dernier Jour d'un condamne,Victor Hugo,1829,Roman,FR,1
+L015,Candide,Voltaire,1759,Roman,FR,2
+L016,Une breve histoire du temps,Stephen Hawking,1988,Science,EN,2
+L017,Sapiens,Yuval Noah Harari,2011,Histoire,EN,1
+L018,Cosmos,Carl Sagan,1980,Science,EN,1
+L019,Le Gene egoiste,Richard Dawkins,1976,Science,EN,1
+L020,Le Meurtre de Roger Ackroyd,Agatha Christie,1926,Policier,EN,3
+L021,Le Chien des Baskerville,Arthur Conan Doyle,1902,Policier,EN,2
+L022,Arsene Lupin gentleman cambrioleur,Maurice Leblanc,1907,Policier,FR,1
+L023,Pietr le Letton,Georges Simenon,1931,Policier,FR,3
+L024,Harry Potter a l'ecole des sorciers,J. K. Rowling,1997,Jeunesse,EN,1
+L025,Le Lion,Joseph Kessel,1958,Roman,FR,1
+L026,Le Petit Nicolas,Goscinny et Sempe,1959,Jeunesse,FR,3
+L027,Les Hirondelles de Kaboul,Yasmina Khadra,2002,Roman,FR,1
+L028,La Nuit sacree,Tahar Ben Jelloun,1987,Roman,FR,3
+L029,Notre-Dame de Paris,Victor Hugo,1831,Roman,FR,3
+L030,Les Mille et Une Nuits,Antoine Galland (trad.),1704,Roman,AR,2
